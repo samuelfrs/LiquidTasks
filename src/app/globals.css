@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0c;
+  --foreground: #f4f4f5;
+}
+
+@theme inline {
+  --color-charcoal: #0a0a0c;
+  --color-charcoal-light: #161616;
+  --color-neon-green: #d7ff00;
+  --color-neon-green-dim: #b8de00;
+  --color-foreground: var(--foreground);
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Custom Neo-Brutalist Utilities */
+@layer utilities {
+  .brutal-border {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .brutal-border-active {
+    border: 1px solid var(--color-neon-green);
+    box-shadow: 0 0 10px rgba(215, 255, 0, 0.2);
+  }
+}
