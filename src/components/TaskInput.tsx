@@ -24,7 +24,7 @@ export function TaskInput({ onAdd }: TaskInputProps) {
         value={value}
         onChange={(e) => setValue(e.target.value)}
         placeholder="WHAT NEEDS TO BE DONE?"
-        className="w-full bg-transparent border-b-2 border-white/20 text-white placeholder-white/30 text-xl md:text-3xl font-black py-4 px-0 outline-none transition-all duration-300 focus:border-neon-green"
+        className="w-full bg-transparent border-b-2 border-white/20 text-white placeholder-white/30 text-xl md:text-3xl font-black py-4 pl-0 pr-36 md:pr-48 outline-none transition-all duration-300 focus:border-neon-green"
       />
       <button
         type="submit"
